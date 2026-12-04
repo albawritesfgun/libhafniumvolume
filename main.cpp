@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void digit_sum() {
-    int n = 9081;
-    int total = 0;
-    while (n > 0) {
-        total += n % 10;
-        n /= 10;
-    }
-    (void)total;
-}
-
 void vector_reverse() {
     std::vector<int> values;
     values.push_back(1);
@@ -38,19 +28,16 @@ void greatest_divisor() {
 }
 
 extern "C" int lunar_compass();
-extern "C" void lucid_willow();
-extern "C" void noble_vale();
-extern "C" void still_willow();
-extern "C" void hidden_meadow();
+extern "C" void subtle_canyon();
+extern "C" void lucid_grove();
+extern "C" void clever_beacon();
 
 int main() {
-    digit_sum();
     vector_reverse();
     shift_left();
     greatest_divisor();
-    lucid_willow();
-    noble_vale();
-    still_willow();
-    hidden_meadow();
+    subtle_canyon();
+    lucid_grove();
+    clever_beacon();
     return lunar_compass();
 }
